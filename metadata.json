@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA AI — Smart Study Planner",
+  "description": "A smart study planner and AI-powered academic workspace featuring daily and weekly task scheduling, calendar & upcoming assignments, AI study assistant, notes generator, quiz studio, English lab, and progress analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
